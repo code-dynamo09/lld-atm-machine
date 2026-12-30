@@ -27,6 +27,9 @@ public class BankServiceImpl implements BankApi{
 
     }
 
+    // Here I am treating Card number mapped to account number
+    // so just using card number every where in the code base instead of account number
+
     private void initialiseDatastores() {
         cardPins.put("1234-5678-9012", "4321");
         accountBalances.put("1234-5678-9012", 2500000.00);
